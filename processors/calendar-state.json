@@ -473,6 +473,14 @@
       "path": "layouts/events/2027-05-24-serata-gattogordo.md",
       "hash": "9ee7b5f3c74ebdf126c06704737f89887f297fc74d0e117902e87199f2a2a25c"
     },
+    "60qjao9j6gs3ib9kc5i34b9k6crj6b9p74pm2bb26sr3id9o74pm4ob1c4@google.com/2027-05-31T19:00:00+02:00": {
+      "uid": "60qjao9j6gs3ib9kc5i34b9k6crj6b9p74pm2bb26sr3id9o74pm4ob1c4@google.com",
+      "original": "2027-05-31T19:00:00+02:00",
+      "date": "2027-05-31",
+      "slug": "serata-gattogordo",
+      "path": "layouts/events/2027-05-31-serata-gattogordo.md",
+      "hash": "25ee44b6425e0dddce105307ce249c535e736038c7878b21070146af76c23628"
+    },
     "65gikkhnmqbqmbhnd1bs812lin@google.com/2026-10-19T19:00:00+02:00": {
       "uid": "65gikkhnmqbqmbhnd1bs812lin@google.com",
       "original": "2026-10-19T19:00:00+02:00",
