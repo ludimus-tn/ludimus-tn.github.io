@@ -17,6 +17,14 @@
       "path": "layouts/events/2026-10-25-evento-stracot-drena.md",
       "hash": "587ac742e790de97c5f0c2c62e933d3d87a46dbcfffb29dd85493e473e8a512c"
     },
+    "0vdu799te3c0l0u17efgi2g67t@google.com": {
+      "uid": "0vdu799te3c0l0u17efgi2g67t@google.com",
+      "original": "2026-12-22T18:00:00+01:00",
+      "date": "2026-12-22",
+      "slug": "evento-serata-giochi-rovereto-la-ciacera",
+      "path": "layouts/events/2026-12-22-evento-serata-giochi-rovereto-la-ciacera.md",
+      "hash": "895cdced8570d80945f1ffbc1ff68a316e6e62137cd1d81a20f8ecc8c0534619"
+    },
     "1pla0vr9te930khc1kpiuvdu7r@google.com": {
       "uid": "1pla0vr9te930khc1kpiuvdu7r@google.com",
       "original": "2026-11-14T14:30:00+01:00",
@@ -640,6 +648,9 @@
     },
     "0oucc7hf5qu5pfjatpg86ph8r4@google.com": {
       "slug": "evento-stracot-drena"
+    },
+    "0vdu799te3c0l0u17efgi2g67t@google.com": {
+      "slug": "evento-serata-giochi-rovereto-la-ciacera"
     },
     "1pla0vr9te930khc1kpiuvdu7r@google.com": {
       "slug": "evento-biblioteca-trento"
