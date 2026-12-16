@@ -1,10 +1,10 @@
-event_title: Evento per il 255 Anniversario del Corpo Musicale della città di Trento
+event_title: Evento per il 225° Anniversario del Corpo Musicale della città di Trento
 event_description: Sabato 27 Giugno 2026 vieni a giocare con Ludimus!
-event_og: https://ludimus.it/static/img/events/default_riva.jpg
+event_og: https://ludimus.it/static/img/events/default_trento.png
 
 # Giochi da Tavolo
 
-### Partecipa all'evento per il 255° anniversario
+### Partecipa all'evento per il 225° anniversario
 
 📅 Sabato 27 Giugno 2026
 🕰 dalle 14:00 alle 18:00
