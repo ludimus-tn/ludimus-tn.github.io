@@ -17,13 +17,101 @@
       "path": "layouts/events/2026-10-25-evento-stracot-drena.md",
       "hash": "587ac742e790de97c5f0c2c62e933d3d87a46dbcfffb29dd85493e473e8a512c"
     },
-    "0vdu799te3c0l0u17efgi2g67t@google.com": {
-      "uid": "0vdu799te3c0l0u17efgi2g67t@google.com",
+    "0so8h7sdtq1mi42dv40t13a1pr@google.com/2027-01-20T19:30:00+01:00": {
+      "uid": "0so8h7sdtq1mi42dv40t13a1pr@google.com",
+      "original": "2027-01-20T19:30:00+01:00",
+      "date": "2027-01-20",
+      "slug": "serata-cantiere26",
+      "path": "layouts/events/2027-01-20-serata-cantiere26.md",
+      "hash": "b16ca70135af51f4082c4741f8326a75d89aba55b91d5a09a5b268ae56faba87"
+    },
+    "0so8h7sdtq1mi42dv40t13a1pr@google.com/2027-02-03T19:30:00+01:00": {
+      "uid": "0so8h7sdtq1mi42dv40t13a1pr@google.com",
+      "original": "2027-02-03T19:30:00+01:00",
+      "date": "2027-02-03",
+      "slug": "serata-cantiere26",
+      "path": "layouts/events/2027-02-03-serata-cantiere26.md",
+      "hash": "43c202676d80bc546b64bfe843cfb8c3bfdefc648af1b81b62b8005345a45343"
+    },
+    "0so8h7sdtq1mi42dv40t13a1pr@google.com/2027-02-17T19:30:00+01:00": {
+      "uid": "0so8h7sdtq1mi42dv40t13a1pr@google.com",
+      "original": "2027-02-17T19:30:00+01:00",
+      "date": "2027-02-17",
+      "slug": "serata-cantiere26",
+      "path": "layouts/events/2027-02-17-serata-cantiere26.md",
+      "hash": "6a42b13f76342ba4917d42977673df9176099cea1295c75bf93e15becf467cb2"
+    },
+    "0so8h7sdtq1mi42dv40t13a1pr@google.com/2027-03-03T19:30:00+01:00": {
+      "uid": "0so8h7sdtq1mi42dv40t13a1pr@google.com",
+      "original": "2027-03-03T19:30:00+01:00",
+      "date": "2027-03-03",
+      "slug": "serata-cantiere26",
+      "path": "layouts/events/2027-03-03-serata-cantiere26.md",
+      "hash": "13d93370290688d8cbc7d5fe0b1d13e2048b6a3ae4e01b40609603642133bb0c"
+    },
+    "0so8h7sdtq1mi42dv40t13a1pr@google.com/2027-03-17T19:30:00+01:00": {
+      "uid": "0so8h7sdtq1mi42dv40t13a1pr@google.com",
+      "original": "2027-03-17T19:30:00+01:00",
+      "date": "2027-03-17",
+      "slug": "serata-cantiere26",
+      "path": "layouts/events/2027-03-17-serata-cantiere26.md",
+      "hash": "d49f05a735f2f1eaa6fcc56cdd2dc5bff12813c018835f67294bf880924d1ec8"
+    },
+    "0so8h7sdtq1mi42dv40t13a1pr@google.com/2027-03-31T19:30:00+02:00": {
+      "uid": "0so8h7sdtq1mi42dv40t13a1pr@google.com",
+      "original": "2027-03-31T19:30:00+02:00",
+      "date": "2027-03-31",
+      "slug": "serata-cantiere26",
+      "path": "layouts/events/2027-03-31-serata-cantiere26.md",
+      "hash": "0c77e3631bc05ab1727c029cf56965844d30d6427e5b4f7db01705cae8c442c9"
+    },
+    "0so8h7sdtq1mi42dv40t13a1pr@google.com/2027-04-14T19:30:00+02:00": {
+      "uid": "0so8h7sdtq1mi42dv40t13a1pr@google.com",
+      "original": "2027-04-14T19:30:00+02:00",
+      "date": "2027-04-14",
+      "slug": "serata-cantiere26",
+      "path": "layouts/events/2027-04-14-serata-cantiere26.md",
+      "hash": "e5a9c885b10515315b5c14d79fcb010a4524c0c7f4ad277abc3e8d37af4388e0"
+    },
+    "0so8h7sdtq1mi42dv40t13a1pr@google.com/2027-04-28T19:30:00+02:00": {
+      "uid": "0so8h7sdtq1mi42dv40t13a1pr@google.com",
+      "original": "2027-04-28T19:30:00+02:00",
+      "date": "2027-04-28",
+      "slug": "serata-cantiere26",
+      "path": "layouts/events/2027-04-28-serata-cantiere26.md",
+      "hash": "4f4319c5d2939d48d7e79d2f4c30421a977125bfeb0f6f35a2f8ec5ceba72efc"
+    },
+    "0so8h7sdtq1mi42dv40t13a1pr@google.com/2027-05-12T19:30:00+02:00": {
+      "uid": "0so8h7sdtq1mi42dv40t13a1pr@google.com",
+      "original": "2027-05-12T19:30:00+02:00",
+      "date": "2027-05-12",
+      "slug": "serata-cantiere26",
+      "path": "layouts/events/2027-05-12-serata-cantiere26.md",
+      "hash": "32dd521f0bab8adb7def2f97c102b5533e70433c9b77be3c6f3e053955d13a3a"
+    },
+    "0so8h7sdtq1mi42dv40t13a1pr@google.com/2027-05-26T19:30:00+02:00": {
+      "uid": "0so8h7sdtq1mi42dv40t13a1pr@google.com",
+      "original": "2027-05-26T19:30:00+02:00",
+      "date": "2027-05-26",
+      "slug": "serata-cantiere26",
+      "path": "layouts/events/2027-05-26-serata-cantiere26.md",
+      "hash": "0f0669ac300c0717bfdc9d41708a18977783592b3e9a93eaf1930160fc502783"
+    },
+    "0so8h7sdtq1mi42dv40t13a1pr@google.com/2027-06-09T19:30:00+02:00": {
+      "uid": "0so8h7sdtq1mi42dv40t13a1pr@google.com",
+      "original": "2027-06-09T19:30:00+02:00",
+      "date": "2027-06-09",
+      "slug": "serata-cantiere26",
+      "path": "layouts/events/2027-06-09-serata-cantiere26.md",
+      "hash": "925b6868492992345c85a136d240496a979dc9630b6350276b7668e3cb0b3287"
+    },
+    "1f9jo7o6sfg6mk8nbo265ajp98@google.com": {
+      "uid": "1f9jo7o6sfg6mk8nbo265ajp98@google.com",
       "original": "2026-12-22T18:00:00+01:00",
       "date": "2026-12-22",
       "slug": "evento-serata-giochi-rovereto-la-ciacera",
       "path": "layouts/events/2026-12-22-evento-serata-giochi-rovereto-la-ciacera.md",
-      "hash": "895cdced8570d80945f1ffbc1ff68a316e6e62137cd1d81a20f8ecc8c0534619"
+      "hash": "55f6bfdf84523ba6712173fdabe20ab9007c55caef94f57c776da8b0155288fb"
     },
     "1pla0vr9te930khc1kpiuvdu7r@google.com": {
       "uid": "1pla0vr9te930khc1kpiuvdu7r@google.com",
@@ -288,6 +376,14 @@
       "slug": "evento-biblioteca-trento",
       "path": "layouts/events/2026-12-19-evento-biblioteca-trento.md",
       "hash": "5100762fd0ed77c6fe84add69576f89f876eb42f0854529ab68742520088428e"
+    },
+    "542hjv1jpgs5bu4slpst4e3q56@google.com": {
+      "uid": "542hjv1jpgs5bu4slpst4e3q56@google.com",
+      "original": "2027-01-06T19:30:00+01:00",
+      "date": "2027-01-06",
+      "slug": "serata-luogo-comune-riva",
+      "path": "layouts/events/2027-01-06-serata-luogo-comune-riva.md",
+      "hash": "fd6791857be6483f686042f1603882cef557286a57789529a9bd7504e2309dd0"
     },
     "569vt7barvphgu02aibof85ncm@google.com": {
       "uid": "569vt7barvphgu02aibof85ncm@google.com",
@@ -617,6 +713,102 @@
       "path": "layouts/events/2026-11-20-serata-doppiomalto.md",
       "hash": "fc0bd13e5a1ce0409c21863f9be1ab2f60af7c5d6dff4c6e65dab06476e32188"
     },
+    "7pug0b7dgu9pj52lsn4f98e24t@google.com/2027-01-13T19:30:00+01:00": {
+      "uid": "7pug0b7dgu9pj52lsn4f98e24t@google.com",
+      "original": "2027-01-13T19:30:00+01:00",
+      "date": "2027-01-13",
+      "slug": "serata-luogo-comune-riva",
+      "path": "layouts/events/2027-01-13-serata-luogo-comune-riva.md",
+      "hash": "4dce540d150dd9cb260009741531af394dd16ea202423676976b0bf5ba9650e5"
+    },
+    "7pug0b7dgu9pj52lsn4f98e24t@google.com/2027-01-27T19:30:00+01:00": {
+      "uid": "7pug0b7dgu9pj52lsn4f98e24t@google.com",
+      "original": "2027-01-27T19:30:00+01:00",
+      "date": "2027-01-27",
+      "slug": "serata-luogo-comune-riva",
+      "path": "layouts/events/2027-01-27-serata-luogo-comune-riva.md",
+      "hash": "14a7311a026a23dfb37aa9de6624e34c61cab5aa7b4e68b165f6eb50946bdc25"
+    },
+    "7pug0b7dgu9pj52lsn4f98e24t@google.com/2027-02-10T19:30:00+01:00": {
+      "uid": "7pug0b7dgu9pj52lsn4f98e24t@google.com",
+      "original": "2027-02-10T19:30:00+01:00",
+      "date": "2027-02-10",
+      "slug": "serata-luogo-comune-riva",
+      "path": "layouts/events/2027-02-10-serata-luogo-comune-riva.md",
+      "hash": "0b2911e144a03dbf988393925dc374f7bfb31417f182dd1742fe61551d598e2c"
+    },
+    "7pug0b7dgu9pj52lsn4f98e24t@google.com/2027-02-24T19:30:00+01:00": {
+      "uid": "7pug0b7dgu9pj52lsn4f98e24t@google.com",
+      "original": "2027-02-24T19:30:00+01:00",
+      "date": "2027-02-24",
+      "slug": "serata-luogo-comune-riva",
+      "path": "layouts/events/2027-02-24-serata-luogo-comune-riva.md",
+      "hash": "6c434cd79248a2b4b3b7048db1399a7ec462d5b5f90fae726a8fb40d30e2e73b"
+    },
+    "7pug0b7dgu9pj52lsn4f98e24t@google.com/2027-03-10T19:30:00+01:00": {
+      "uid": "7pug0b7dgu9pj52lsn4f98e24t@google.com",
+      "original": "2027-03-10T19:30:00+01:00",
+      "date": "2027-03-10",
+      "slug": "serata-luogo-comune-riva",
+      "path": "layouts/events/2027-03-10-serata-luogo-comune-riva.md",
+      "hash": "df99aee96b22841df04247b31c71f39fea3b035e12e6f0d8a4dfee5cf1ff94a3"
+    },
+    "7pug0b7dgu9pj52lsn4f98e24t@google.com/2027-03-24T19:30:00+01:00": {
+      "uid": "7pug0b7dgu9pj52lsn4f98e24t@google.com",
+      "original": "2027-03-24T19:30:00+01:00",
+      "date": "2027-03-24",
+      "slug": "serata-luogo-comune-riva",
+      "path": "layouts/events/2027-03-24-serata-luogo-comune-riva.md",
+      "hash": "0a928cf07dff8f36aab71d7f5043f9b995d1b4d074a224ce651dd80295654b2f"
+    },
+    "7pug0b7dgu9pj52lsn4f98e24t@google.com/2027-04-07T19:30:00+02:00": {
+      "uid": "7pug0b7dgu9pj52lsn4f98e24t@google.com",
+      "original": "2027-04-07T19:30:00+02:00",
+      "date": "2027-04-07",
+      "slug": "serata-luogo-comune-riva",
+      "path": "layouts/events/2027-04-07-serata-luogo-comune-riva.md",
+      "hash": "43ea473953015a7007a27e976678348692a9effb9eb1d5c222e5a7a396bae1f2"
+    },
+    "7pug0b7dgu9pj52lsn4f98e24t@google.com/2027-04-21T19:30:00+02:00": {
+      "uid": "7pug0b7dgu9pj52lsn4f98e24t@google.com",
+      "original": "2027-04-21T19:30:00+02:00",
+      "date": "2027-04-21",
+      "slug": "serata-luogo-comune-riva",
+      "path": "layouts/events/2027-04-21-serata-luogo-comune-riva.md",
+      "hash": "d66b5633515d7d92d26b1d25cfcafd5d30316dbabad0627e3fdfceb2fe6ae447"
+    },
+    "7pug0b7dgu9pj52lsn4f98e24t@google.com/2027-05-05T19:30:00+02:00": {
+      "uid": "7pug0b7dgu9pj52lsn4f98e24t@google.com",
+      "original": "2027-05-05T19:30:00+02:00",
+      "date": "2027-05-05",
+      "slug": "serata-luogo-comune-riva",
+      "path": "layouts/events/2027-05-05-serata-luogo-comune-riva.md",
+      "hash": "0236dd4fb386514bfd3387a26012a7b6cffb1f3ff19ce262568a1910699d46e2"
+    },
+    "7pug0b7dgu9pj52lsn4f98e24t@google.com/2027-05-19T19:30:00+02:00": {
+      "uid": "7pug0b7dgu9pj52lsn4f98e24t@google.com",
+      "original": "2027-05-19T19:30:00+02:00",
+      "date": "2027-05-19",
+      "slug": "serata-luogo-comune-riva",
+      "path": "layouts/events/2027-05-19-serata-luogo-comune-riva.md",
+      "hash": "9d4bcc3ccf7bfb7d3ab3f45687c83194964b3b0a62d4c20ff6ffe7ccfd353cd7"
+    },
+    "7pug0b7dgu9pj52lsn4f98e24t@google.com/2027-06-02T19:30:00+02:00": {
+      "uid": "7pug0b7dgu9pj52lsn4f98e24t@google.com",
+      "original": "2027-06-02T19:30:00+02:00",
+      "date": "2027-06-02",
+      "slug": "serata-luogo-comune-riva",
+      "path": "layouts/events/2027-06-02-serata-luogo-comune-riva.md",
+      "hash": "0ab21f019f3969d0062976322bfad1e185574e3431d7ecc5ac4b4bf6a8922ad4"
+    },
+    "7pug0b7dgu9pj52lsn4f98e24t@google.com/2027-06-16T19:30:00+02:00": {
+      "uid": "7pug0b7dgu9pj52lsn4f98e24t@google.com",
+      "original": "2027-06-16T19:30:00+02:00",
+      "date": "2027-06-16",
+      "slug": "serata-luogo-comune-riva",
+      "path": "layouts/events/2027-06-16-serata-luogo-comune-riva.md",
+      "hash": "aa6396ac980d6215f6a011781c350fa6a8f69db7ce7d0eb7582b5e378388c427"
+    },
     "d7e9oj8pv8jk7ejv298riflcne@google.com/2026-10-28T20:00:00+01:00": {
       "uid": "d7e9oj8pv8jk7ejv298riflcne@google.com",
       "original": "2026-10-28T20:00:00+01:00",
@@ -657,7 +849,14 @@
     "0oucc7hf5qu5pfjatpg86ph8r4@google.com": {
       "slug": "evento-stracot-drena"
     },
+    "0so8h7sdtq1mi42dv40t13a1pr@google.com": {
+      "slug": "serata-cantiere26",
+      "alias": "cantiere26"
+    },
     "0vdu799te3c0l0u17efgi2g67t@google.com": {
+      "slug": "evento-serata-giochi-rovereto-la-ciacera"
+    },
+    "1f9jo7o6sfg6mk8nbo265ajp98@google.com": {
       "slug": "evento-serata-giochi-rovereto-la-ciacera"
     },
     "1pla0vr9te930khc1kpiuvdu7r@google.com": {
@@ -690,6 +889,10 @@
     },
     "4k7uu5r937vsum2rt337hu5og6@google.com": {
       "slug": "evento-biblioteca-trento"
+    },
+    "542hjv1jpgs5bu4slpst4e3q56@google.com": {
+      "slug": "serata-luogo-comune-riva",
+      "alias": "luogo-comune-riva"
     },
     "569vt7barvphgu02aibof85ncm@google.com": {
       "slug": "serata-doppiomalto",
@@ -730,6 +933,10 @@
     "7pcr37j1g5b5oatdsi43up3n99@google.com": {
       "slug": "serata-doppiomalto",
       "alias": "doppiomalto"
+    },
+    "7pug0b7dgu9pj52lsn4f98e24t@google.com": {
+      "slug": "serata-luogo-comune-riva",
+      "alias": "luogo-comune-riva"
     },
     "d7e9oj8pv8jk7ejv298riflcne@google.com": {
       "slug": "serata-savot-ala",
