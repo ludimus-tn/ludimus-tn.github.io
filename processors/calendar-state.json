@@ -1032,6 +1032,174 @@
       "slug": "serata-savot-ala",
       "path": "layouts/events/2026-12-09-serata-savot-ala.md",
       "hash": "73205ed9c4008f73284555e721308980c49f646982b38582aa65061ab0a54544"
+    },
+    "tb7iug8gpjtp15ohqs65sjm87e@google.com/2027-01-07T20:00:00+01:00": {
+      "uid": "tb7iug8gpjtp15ohqs65sjm87e@google.com",
+      "original": "2027-01-07T20:00:00+01:00",
+      "date": "2027-01-07",
+      "slug": "serata-smartlab",
+      "path": "layouts/events/2027-01-07-serata-smartlab.md",
+      "hash": "680d881244a4a819a3c6df9dd0b70c0cc5db0ad17b22775386dd71e3953f7d8e"
+    },
+    "tb7iug8gpjtp15ohqs65sjm87e@google.com/2027-01-14T20:00:00+01:00": {
+      "uid": "tb7iug8gpjtp15ohqs65sjm87e@google.com",
+      "original": "2027-01-14T20:00:00+01:00",
+      "date": "2027-01-14",
+      "slug": "serata-smartlab",
+      "path": "layouts/events/2027-01-14-serata-smartlab.md",
+      "hash": "64de61f4c6c0526b258a3987e296ff28998b21ebc831afde047d9dda444995d2"
+    },
+    "tb7iug8gpjtp15ohqs65sjm87e@google.com/2027-01-21T20:00:00+01:00": {
+      "uid": "tb7iug8gpjtp15ohqs65sjm87e@google.com",
+      "original": "2027-01-21T20:00:00+01:00",
+      "date": "2027-01-21",
+      "slug": "serata-smartlab",
+      "path": "layouts/events/2027-01-21-serata-smartlab.md",
+      "hash": "e6c078f5c00b24ef6715c80acbf90444c543349040d9f37c4e9a4c675c0a1f44"
+    },
+    "tb7iug8gpjtp15ohqs65sjm87e@google.com/2027-01-28T20:00:00+01:00": {
+      "uid": "tb7iug8gpjtp15ohqs65sjm87e@google.com",
+      "original": "2027-01-28T20:00:00+01:00",
+      "date": "2027-01-28",
+      "slug": "serata-smartlab",
+      "path": "layouts/events/2027-01-28-serata-smartlab.md",
+      "hash": "20d648a77cbd60c2afd2983e80ddae479071d49d85c78c3a42a4a9df64f56324"
+    },
+    "tb7iug8gpjtp15ohqs65sjm87e@google.com/2027-02-04T20:00:00+01:00": {
+      "uid": "tb7iug8gpjtp15ohqs65sjm87e@google.com",
+      "original": "2027-02-04T20:00:00+01:00",
+      "date": "2027-02-04",
+      "slug": "serata-smartlab",
+      "path": "layouts/events/2027-02-04-serata-smartlab.md",
+      "hash": "4ca8f09fb638f567d14c7765b2738372801d769734d2473b1216667065c55691"
+    },
+    "tb7iug8gpjtp15ohqs65sjm87e@google.com/2027-02-11T20:00:00+01:00": {
+      "uid": "tb7iug8gpjtp15ohqs65sjm87e@google.com",
+      "original": "2027-02-11T20:00:00+01:00",
+      "date": "2027-02-11",
+      "slug": "serata-smartlab",
+      "path": "layouts/events/2027-02-11-serata-smartlab.md",
+      "hash": "6d5ba6b90ff91f0a396fceee89fdb94aff3d045f9813aeb22895a72e87ade5c9"
+    },
+    "tb7iug8gpjtp15ohqs65sjm87e@google.com/2027-02-18T20:00:00+01:00": {
+      "uid": "tb7iug8gpjtp15ohqs65sjm87e@google.com",
+      "original": "2027-02-18T20:00:00+01:00",
+      "date": "2027-02-18",
+      "slug": "serata-smartlab",
+      "path": "layouts/events/2027-02-18-serata-smartlab.md",
+      "hash": "d8271bc14ca7e2ca032a0e9a6f21960e3583c9d52457b5f3cca3bfb3fa1a101a"
+    },
+    "tb7iug8gpjtp15ohqs65sjm87e@google.com/2027-02-25T20:00:00+01:00": {
+      "uid": "tb7iug8gpjtp15ohqs65sjm87e@google.com",
+      "original": "2027-02-25T20:00:00+01:00",
+      "date": "2027-02-25",
+      "slug": "serata-smartlab",
+      "path": "layouts/events/2027-02-25-serata-smartlab.md",
+      "hash": "196fb027aa293f8489268ceab0930dd37a4745708cdef2d26d5a206275132c87"
+    },
+    "tb7iug8gpjtp15ohqs65sjm87e@google.com/2027-03-04T20:00:00+01:00": {
+      "uid": "tb7iug8gpjtp15ohqs65sjm87e@google.com",
+      "original": "2027-03-04T20:00:00+01:00",
+      "date": "2027-03-04",
+      "slug": "serata-smartlab",
+      "path": "layouts/events/2027-03-04-serata-smartlab.md",
+      "hash": "066bb5a507d76919b3296a8ef94747c8216dc72c3ec44a07006caa2e0a707ec7"
+    },
+    "tb7iug8gpjtp15ohqs65sjm87e@google.com/2027-03-11T20:00:00+01:00": {
+      "uid": "tb7iug8gpjtp15ohqs65sjm87e@google.com",
+      "original": "2027-03-11T20:00:00+01:00",
+      "date": "2027-03-11",
+      "slug": "serata-smartlab",
+      "path": "layouts/events/2027-03-11-serata-smartlab.md",
+      "hash": "cbd8b43394f2ac146c95b311b2173d7eaac0266b4176c7e8bd7e7ed1a30a96f5"
+    },
+    "tb7iug8gpjtp15ohqs65sjm87e@google.com/2027-03-18T20:00:00+01:00": {
+      "uid": "tb7iug8gpjtp15ohqs65sjm87e@google.com",
+      "original": "2027-03-18T20:00:00+01:00",
+      "date": "2027-03-18",
+      "slug": "serata-smartlab",
+      "path": "layouts/events/2027-03-18-serata-smartlab.md",
+      "hash": "3ec5c48bcf3dace332bffc113bc86e57d76844297240185224ba90fc1984f982"
+    },
+    "tb7iug8gpjtp15ohqs65sjm87e@google.com/2027-03-25T20:00:00+01:00": {
+      "uid": "tb7iug8gpjtp15ohqs65sjm87e@google.com",
+      "original": "2027-03-25T20:00:00+01:00",
+      "date": "2027-03-25",
+      "slug": "serata-smartlab",
+      "path": "layouts/events/2027-03-25-serata-smartlab.md",
+      "hash": "0cfed4cfbff03e37811ce7aa2e0ded49ec2997b90c11a9bc8e3340944b50762f"
+    },
+    "tb7iug8gpjtp15ohqs65sjm87e@google.com/2027-04-01T20:00:00+02:00": {
+      "uid": "tb7iug8gpjtp15ohqs65sjm87e@google.com",
+      "original": "2027-04-01T20:00:00+02:00",
+      "date": "2027-04-01",
+      "slug": "serata-smartlab",
+      "path": "layouts/events/2027-04-01-serata-smartlab.md",
+      "hash": "eec44239df8827224adafab1050ab9698795b0e86d095ac35f7728b38b6b227e"
+    },
+    "tb7iug8gpjtp15ohqs65sjm87e@google.com/2027-04-08T20:00:00+02:00": {
+      "uid": "tb7iug8gpjtp15ohqs65sjm87e@google.com",
+      "original": "2027-04-08T20:00:00+02:00",
+      "date": "2027-04-08",
+      "slug": "serata-smartlab",
+      "path": "layouts/events/2027-04-08-serata-smartlab.md",
+      "hash": "a43935d8dc7dc416c01bb5e24b00a3e495403caf6c985108ccb46ab616c01111"
+    },
+    "tb7iug8gpjtp15ohqs65sjm87e@google.com/2027-04-15T20:00:00+02:00": {
+      "uid": "tb7iug8gpjtp15ohqs65sjm87e@google.com",
+      "original": "2027-04-15T20:00:00+02:00",
+      "date": "2027-04-15",
+      "slug": "serata-smartlab",
+      "path": "layouts/events/2027-04-15-serata-smartlab.md",
+      "hash": "4aef3521fa8fa2e8c92b45066d9c277ead9c3455d6f9730209d2d569211e16b5"
+    },
+    "tb7iug8gpjtp15ohqs65sjm87e@google.com/2027-04-22T20:00:00+02:00": {
+      "uid": "tb7iug8gpjtp15ohqs65sjm87e@google.com",
+      "original": "2027-04-22T20:00:00+02:00",
+      "date": "2027-04-22",
+      "slug": "serata-smartlab",
+      "path": "layouts/events/2027-04-22-serata-smartlab.md",
+      "hash": "65f59ed7deee5ab1e352e8edf7d63de8cc35cb9e6eafe9faa5b70af716eaeb0d"
+    },
+    "tb7iug8gpjtp15ohqs65sjm87e@google.com/2027-04-29T20:00:00+02:00": {
+      "uid": "tb7iug8gpjtp15ohqs65sjm87e@google.com",
+      "original": "2027-04-29T20:00:00+02:00",
+      "date": "2027-04-29",
+      "slug": "serata-smartlab",
+      "path": "layouts/events/2027-04-29-serata-smartlab.md",
+      "hash": "52774eb500f4c633744c30259e79f861d2d370857b83f9eddf9780cef3db9261"
+    },
+    "tb7iug8gpjtp15ohqs65sjm87e@google.com/2027-05-06T20:00:00+02:00": {
+      "uid": "tb7iug8gpjtp15ohqs65sjm87e@google.com",
+      "original": "2027-05-06T20:00:00+02:00",
+      "date": "2027-05-06",
+      "slug": "serata-smartlab",
+      "path": "layouts/events/2027-05-06-serata-smartlab.md",
+      "hash": "d49b3a742a869c27734b946d667b569f63cfdf736a5385eb3b853ae96d9ad3dc"
+    },
+    "tb7iug8gpjtp15ohqs65sjm87e@google.com/2027-05-13T20:00:00+02:00": {
+      "uid": "tb7iug8gpjtp15ohqs65sjm87e@google.com",
+      "original": "2027-05-13T20:00:00+02:00",
+      "date": "2027-05-13",
+      "slug": "serata-smartlab",
+      "path": "layouts/events/2027-05-13-serata-smartlab.md",
+      "hash": "ea8b72ccecea62ce28afa42a91f34cdb93fac8d84065f41e3f1cc9a6fc67f67b"
+    },
+    "tb7iug8gpjtp15ohqs65sjm87e@google.com/2027-05-20T20:00:00+02:00": {
+      "uid": "tb7iug8gpjtp15ohqs65sjm87e@google.com",
+      "original": "2027-05-20T20:00:00+02:00",
+      "date": "2027-05-20",
+      "slug": "serata-smartlab",
+      "path": "layouts/events/2027-05-20-serata-smartlab.md",
+      "hash": "e4648da01ffb5284262918a2f53da85fd2a5aadac292ddfafe92845732df8468"
+    },
+    "tb7iug8gpjtp15ohqs65sjm87e@google.com/2027-05-27T20:00:00+02:00": {
+      "uid": "tb7iug8gpjtp15ohqs65sjm87e@google.com",
+      "original": "2027-05-27T20:00:00+02:00",
+      "date": "2027-05-27",
+      "slug": "serata-smartlab",
+      "path": "layouts/events/2027-05-27-serata-smartlab.md",
+      "hash": "664de473325cc765386bb988781a6c6bf3578f09f1bed26d5693317f4cf105f3"
     }
   },
   "routes": {
@@ -1145,6 +1313,10 @@
     "d7e9oj8pv8jk7ejv298riflcne@google.com": {
       "slug": "serata-savot-ala",
       "alias": "savot-ala"
+    },
+    "tb7iug8gpjtp15ohqs65sjm87e@google.com": {
+      "slug": "serata-smartlab",
+      "alias": "smartlab"
     }
   }
 }
