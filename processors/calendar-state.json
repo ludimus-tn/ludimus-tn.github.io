@@ -241,6 +241,14 @@
       "path": "layouts/events/2026-11-21-evento-festivalmeteorologia-2026.md",
       "hash": "809ec8f4c3fbbab69f4f14f43a4999cf316233bf888d679c190622319c19a76e"
     },
+    "3u4u23psb6vg9tgaus8h859bsv@google.com": {
+      "uid": "3u4u23psb6vg9tgaus8h859bsv@google.com",
+      "original": "2027-01-29T19:00:00+01:00",
+      "date": "2027-01-29",
+      "slug": "serata-doppiomalto",
+      "path": "layouts/events/2027-01-29-serata-doppiomalto.md",
+      "hash": "b6d99e23d4eb580d0ca4fd1221f1749e2cdd3bdfadbc5fe47d7ed67bf40f1c80"
+    },
     "435844qjr7c0t37rs2n0i5bis4@google.com": {
       "uid": "435844qjr7c0t37rs2n0i5bis4@google.com",
       "original": "2026-12-05T13:00:00+01:00",
@@ -400,6 +408,14 @@
       "slug": "serata-doppiomalto",
       "path": "layouts/events/2026-10-23-serata-doppiomalto.md",
       "hash": "7e18c9addee99e5e0b15f7947131524cb630dc4bb5b1ac1da130bc02b2954d44"
+    },
+    "5jc0k6k76v1rqtaqdod1nkcamv@google.com": {
+      "uid": "5jc0k6k76v1rqtaqdod1nkcamv@google.com",
+      "original": "2027-01-15T19:00:00+01:00",
+      "date": "2027-01-15",
+      "slug": "serata-doppiomalto",
+      "path": "layouts/events/2027-01-15-serata-doppiomalto.md",
+      "hash": "2690cb9f78bcedfbf80884b38862246d2c5b385a6630e966d72a6e3d5166d4db"
     },
     "5qo18orkue8p7n2br2rehamq6t@google.com": {
       "uid": "5qo18orkue8p7n2br2rehamq6t@google.com",
@@ -721,6 +737,166 @@
       "path": "layouts/events/2026-12-04-serata-doppiomalto.md",
       "hash": "ca5c24d9d2c3833b159c43d1fa2e8e5d3c409954e90d7c36ec9a9ff87fe23ecf"
     },
+    "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com/2027-01-13T19:30:00+01:00": {
+      "uid": "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com",
+      "original": "2027-01-13T19:30:00+01:00",
+      "date": "2027-01-13",
+      "slug": "serata-bibliotecabaselgadipine",
+      "path": "layouts/events/2027-01-13-serata-bibliotecabaselgadipine.md",
+      "hash": "5f42dedda279da91cfb6f1ecb200fb8595b11d63581a906729c58cc3de64fc68"
+    },
+    "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com/2027-01-20T19:30:00+01:00": {
+      "uid": "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com",
+      "original": "2027-01-20T19:30:00+01:00",
+      "date": "2027-01-20",
+      "slug": "serata-bibliotecabaselgadipine",
+      "path": "layouts/events/2027-01-20-serata-bibliotecabaselgadipine.md",
+      "hash": "c0b39b8ab301a8dbd30bebd796af05cbb98007d79be4771fdf3bab167e909c6b"
+    },
+    "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com/2027-01-27T19:30:00+01:00": {
+      "uid": "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com",
+      "original": "2027-01-27T19:30:00+01:00",
+      "date": "2027-01-27",
+      "slug": "serata-bibliotecabaselgadipine",
+      "path": "layouts/events/2027-01-27-serata-bibliotecabaselgadipine.md",
+      "hash": "398a2774057c84032ffe39d678b9e2fe4934752af34e97db4f422bdd83579d0c"
+    },
+    "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com/2027-02-03T19:30:00+01:00": {
+      "uid": "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com",
+      "original": "2027-02-03T19:30:00+01:00",
+      "date": "2027-02-03",
+      "slug": "serata-bibliotecabaselgadipine",
+      "path": "layouts/events/2027-02-03-serata-bibliotecabaselgadipine.md",
+      "hash": "2a77a59df0cf7abede2c6597b32755961119b8bde8c905705b94eefd21bd6cf4"
+    },
+    "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com/2027-02-10T19:30:00+01:00": {
+      "uid": "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com",
+      "original": "2027-02-10T19:30:00+01:00",
+      "date": "2027-02-10",
+      "slug": "serata-bibliotecabaselgadipine",
+      "path": "layouts/events/2027-02-10-serata-bibliotecabaselgadipine.md",
+      "hash": "e0c96a9398ec3ffc7f280558db7380da7c5c5f46dc9292d0e168f09858b6cb01"
+    },
+    "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com/2027-02-17T19:30:00+01:00": {
+      "uid": "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com",
+      "original": "2027-02-17T19:30:00+01:00",
+      "date": "2027-02-17",
+      "slug": "serata-bibliotecabaselgadipine",
+      "path": "layouts/events/2027-02-17-serata-bibliotecabaselgadipine.md",
+      "hash": "eccce8f1d9f72b95c6c33a94f926e18bf298174a75cb21f3608247d21baff136"
+    },
+    "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com/2027-02-24T19:30:00+01:00": {
+      "uid": "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com",
+      "original": "2027-02-24T19:30:00+01:00",
+      "date": "2027-02-24",
+      "slug": "serata-bibliotecabaselgadipine",
+      "path": "layouts/events/2027-02-24-serata-bibliotecabaselgadipine.md",
+      "hash": "a79704fec62d22bbc822f7eb6f01a20b0d163cbfecb043652cddc8bbf946a530"
+    },
+    "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com/2027-03-03T19:30:00+01:00": {
+      "uid": "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com",
+      "original": "2027-03-03T19:30:00+01:00",
+      "date": "2027-03-03",
+      "slug": "serata-bibliotecabaselgadipine",
+      "path": "layouts/events/2027-03-03-serata-bibliotecabaselgadipine.md",
+      "hash": "74af57dc9f6df1a93f1a8161b84f3280fb09b7972870708e9e9f2b70b7ea4835"
+    },
+    "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com/2027-03-10T19:30:00+01:00": {
+      "uid": "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com",
+      "original": "2027-03-10T19:30:00+01:00",
+      "date": "2027-03-10",
+      "slug": "serata-bibliotecabaselgadipine",
+      "path": "layouts/events/2027-03-10-serata-bibliotecabaselgadipine.md",
+      "hash": "4b150ca7ffb8a69e6d5f01611a0e79ddcc68105ce01440a0ad4394b8813251de"
+    },
+    "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com/2027-03-17T19:30:00+01:00": {
+      "uid": "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com",
+      "original": "2027-03-17T19:30:00+01:00",
+      "date": "2027-03-17",
+      "slug": "serata-bibliotecabaselgadipine",
+      "path": "layouts/events/2027-03-17-serata-bibliotecabaselgadipine.md",
+      "hash": "69164e1dbf11d4fe7b8225f8b08723e114321718eb44fa0c7caf5d9440ce7177"
+    },
+    "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com/2027-03-24T19:30:00+01:00": {
+      "uid": "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com",
+      "original": "2027-03-24T19:30:00+01:00",
+      "date": "2027-03-24",
+      "slug": "serata-bibliotecabaselgadipine",
+      "path": "layouts/events/2027-03-24-serata-bibliotecabaselgadipine.md",
+      "hash": "2fd9f692703b7ac4482e9f9054b67b847faae584449ca64145ed8dfb58e19912"
+    },
+    "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com/2027-03-31T19:30:00+02:00": {
+      "uid": "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com",
+      "original": "2027-03-31T19:30:00+02:00",
+      "date": "2027-03-31",
+      "slug": "serata-bibliotecabaselgadipine",
+      "path": "layouts/events/2027-03-31-serata-bibliotecabaselgadipine.md",
+      "hash": "bb51b403198a3c2e97b1ebcb826f83b054e199272bfe609e3e69ae7452f173e9"
+    },
+    "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com/2027-04-07T19:30:00+02:00": {
+      "uid": "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com",
+      "original": "2027-04-07T19:30:00+02:00",
+      "date": "2027-04-07",
+      "slug": "serata-bibliotecabaselgadipine",
+      "path": "layouts/events/2027-04-07-serata-bibliotecabaselgadipine.md",
+      "hash": "19cd3db21a8cea2e5273b1fe7d983184ef5771ee664837f0ce8118d095979f0a"
+    },
+    "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com/2027-04-14T19:30:00+02:00": {
+      "uid": "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com",
+      "original": "2027-04-14T19:30:00+02:00",
+      "date": "2027-04-14",
+      "slug": "serata-bibliotecabaselgadipine",
+      "path": "layouts/events/2027-04-14-serata-bibliotecabaselgadipine.md",
+      "hash": "85f788b144ee4aeda192d45f0422d938e8b0f8d911f4b12d3f9f60eb5f26564f"
+    },
+    "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com/2027-04-21T19:30:00+02:00": {
+      "uid": "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com",
+      "original": "2027-04-21T19:30:00+02:00",
+      "date": "2027-04-21",
+      "slug": "serata-bibliotecabaselgadipine",
+      "path": "layouts/events/2027-04-21-serata-bibliotecabaselgadipine.md",
+      "hash": "8b8e971a7c247f3a87679b1a6634238fafbfb970194649b87b392b77f449c470"
+    },
+    "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com/2027-04-28T19:30:00+02:00": {
+      "uid": "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com",
+      "original": "2027-04-28T19:30:00+02:00",
+      "date": "2027-04-28",
+      "slug": "serata-bibliotecabaselgadipine",
+      "path": "layouts/events/2027-04-28-serata-bibliotecabaselgadipine.md",
+      "hash": "85f2ad8a4b629300454a9424430e0e5a4efe5f23c2ba73c42d3cbd682d319ac6"
+    },
+    "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com/2027-05-05T19:30:00+02:00": {
+      "uid": "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com",
+      "original": "2027-05-05T19:30:00+02:00",
+      "date": "2027-05-05",
+      "slug": "serata-bibliotecabaselgadipine",
+      "path": "layouts/events/2027-05-05-serata-bibliotecabaselgadipine.md",
+      "hash": "560338745ca5eb69a78dfe72f96c81acf620757e13416443cc50f3afa7596d79"
+    },
+    "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com/2027-05-12T19:30:00+02:00": {
+      "uid": "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com",
+      "original": "2027-05-12T19:30:00+02:00",
+      "date": "2027-05-12",
+      "slug": "serata-bibliotecabaselgadipine",
+      "path": "layouts/events/2027-05-12-serata-bibliotecabaselgadipine.md",
+      "hash": "d9b9c2b8354ea86f8f1b06e8347d1cef8fc3092152d8f4772b8788d186a29942"
+    },
+    "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com/2027-05-19T19:30:00+02:00": {
+      "uid": "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com",
+      "original": "2027-05-19T19:30:00+02:00",
+      "date": "2027-05-19",
+      "slug": "serata-bibliotecabaselgadipine",
+      "path": "layouts/events/2027-05-19-serata-bibliotecabaselgadipine.md",
+      "hash": "92b450502f5bf379c6b15fb376a363a80a79f606f583076ecf8239359999f3e9"
+    },
+    "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com/2027-05-26T19:30:00+02:00": {
+      "uid": "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com",
+      "original": "2027-05-26T19:30:00+02:00",
+      "date": "2027-05-26",
+      "slug": "serata-bibliotecabaselgadipine",
+      "path": "layouts/events/2027-05-26-serata-bibliotecabaselgadipine.md",
+      "hash": "bfb082ac2e88c5b1379237615792d3230b27acb128ffb5accf7e92b32fb3c2fc"
+    },
     "7pcr37j1g5b5oatdsi43up3n99@google.com": {
       "uid": "7pcr37j1g5b5oatdsi43up3n99@google.com",
       "original": "2026-11-20T19:00:00+01:00",
@@ -889,6 +1065,10 @@
     "2m99i0ame69qvbpopmnmbeaqmo@google.com": {
       "slug": "evento-festivalmeteorologia-2026"
     },
+    "3u4u23psb6vg9tgaus8h859bsv@google.com": {
+      "slug": "serata-doppiomalto",
+      "alias": "doppiomalto"
+    },
     "435844qjr7c0t37rs2n0i5bis4@google.com": {
       "slug": "evento-evento-giochi-contentissimo"
     },
@@ -911,6 +1091,10 @@
       "alias": "luogo-comune-riva"
     },
     "569vt7barvphgu02aibof85ncm@google.com": {
+      "slug": "serata-doppiomalto",
+      "alias": "doppiomalto"
+    },
+    "5jc0k6k76v1rqtaqdod1nkcamv@google.com": {
       "slug": "serata-doppiomalto",
       "alias": "doppiomalto"
     },
@@ -945,6 +1129,10 @@
     "74nau0q3bbdutnsc5rbk8sl1s8@google.com": {
       "slug": "serata-doppiomalto",
       "alias": "doppiomalto"
+    },
+    "75ijid9i6kqmcbb3c9imcb9kcpij0bb2cpi3gb9m71h3ic1ocpgj0cpj64@google.com": {
+      "slug": "serata-bibliotecabaselgadipine",
+      "alias": "bibliotecabaselgadipine"
     },
     "7pcr37j1g5b5oatdsi43up3n99@google.com": {
       "slug": "serata-doppiomalto",
